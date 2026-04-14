@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently learing
+I'm currently learning
 
 
 ## 🌐 Socials:
